@@ -609,7 +609,13 @@ export default function Home() {
 
           <div className="mt-8 pt-6 border-t border-slate-800 text-center text-xs text-slate-600">
             © 2024 ÜÇ-EL Asansör. Tüm Hakları Saklıdır. &nbsp;|&nbsp; İzmir,
-            Türkiye
+            Türkiye &nbsp;|&nbsp; Tasarım ve yazılım:{" "}
+            <a
+              href="https://izmirwebstore.com/"
+              className="hover:text-slate-400 transition-colors"
+            >
+              İzmir WebStore
+            </a>
           </div>
         </div>
       </footer>
